@@ -17,6 +17,7 @@ désactiver: deactivate
 
 sur linux l'installation de venv peut-être nécessaire: 
 sudo apt update
+
 sudo apt install python3-venv
 
 3- installer les requirements: 
