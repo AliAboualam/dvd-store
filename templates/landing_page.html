@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>DVD Store</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <header class="navbar">
+        <a href="/checkout" class="cart-link">
+            🛒
+            <span id="cart-count">0</span>
+        </a>
+    </header>
+    <div class="logo">
+        <img class="dvd-logo" src="{{ url_for('static', filename='images/dvd_logo.png')}}" alt="logo">
+    </div>
+    <h1 class="page-title">Welcome to our really old DVD store!</h1>
+    <h2 class="promo">Special Promotion on Back to the Future DVDs!</h2>
+    <search class="dvd-search">
+        <label for="dvd-search" class="search-label">Type the DVD you're looking for</label>
+        <input id="dvd-search" type="search" placeholder="Type a movie title">
+        <button type="button" class="search-button">Search</button>
+    </search>
+    <div id="dvd-suggestions"></div>
+    <script src="{{ url_for('static', filename='cart.js') }}"></script>
+</body>
+
+</html>
