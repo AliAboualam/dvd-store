@@ -9,13 +9,25 @@ Etapes à suivre:
 2- Créer un environnement virtuel: 
 dans le terminal:
 
-création: python -m venv nom_du_venv
+création: 
+
+python -m venv nom_du_venv
+
 activation: 
-powershell:  nom_du_venv/Scripts/Activate.ps1
-mac & linux: source nom_du_venv/bin/activate
-désactiver: deactivate
+
+powershell:  
+
+nom_du_venv/Scripts/Activate.ps1
+mac & linux: 
+
+source nom_du_venv/bin/activate
+
+désactiver: 
+
+deactivate
 
 sur linux l'installation de venv peut-être nécessaire: 
+
 sudo apt update
 
 sudo apt install python3-venv
@@ -24,7 +36,9 @@ sudo apt install python3-venv
 
 pip install -r requirements.txt
 
-4- dans le terminal, entrer: flask run
+4- dans le terminal, entrer: 
+
+flask run
 
 5- dans le navigateur, aller à localhost:5000
 
